@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e3b">
+  <meta name="description" content="NADEV OTOMOTIF — sistem manajemen bengkel modern.">
+  <title>NADEV OTOMOTIF — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="NADEV OTOMOTIF dashboard">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 21.5 9.1 11h13.8L27 21.5M7 20h18M10 21v3m12-3v3M11.5 16h9M14 11l-1.5 5m6-5 1.5 5"/></svg></span>
+        <span class="brand-copy"><strong>NADEV</strong><small>OTOMOTIF</small></span>
+      </a>
+      <button class="workspace" id="workspaceButton" type="button" title="Buka pengaturan bengkel"><span class="workspace-dot"></span><span><b>Bengkel Nadev</b><small>Workspace utama</small></span><span class="chevron">⌄</span></button>
+      <nav class="navigation" aria-label="Menu utama">
+        <p class="nav-label">MENU UTAMA</p>
+        <a class="nav-link active" href="#dashboard" data-view="dashboard"><span class="nav-icon">▦</span>Dashboard</a>
+        <p class="nav-label nav-spaced">MANAJEMEN BENGKEL</p>
+        <a class="nav-link" href="#services" data-view="services"><span class="nav-icon">⌁</span>Operasional servis</a>
+        <a class="nav-link" href="#vehicles" data-view="vehicles"><span class="nav-icon">▰</span>Kendaraan</a>
+        <a class="nav-link" href="#customers" data-view="customers"><span class="nav-icon">♙</span>Pelanggan</a>
+        <a class="nav-link" href="#products" data-view="products"><span class="nav-icon">▣</span>Produk &amp; sparepart</a>
+        <a class="nav-link" href="#inventory" data-view="inventory"><span class="nav-icon">▤</span>Manajemen stok</a>
+        <a class="nav-link" href="#purchases" data-view="purchases"><span class="nav-icon">⇩</span>Pembelian</a>
+        <a class="nav-link" href="#suppliers" data-view="suppliers"><span class="nav-icon">♧</span>Supplier</a>
+        <a class="nav-link" href="#transactions" data-view="transactions"><span class="nav-icon">▧</span>Penjualan &amp; kasir</a>
+        <a class="nav-link" href="#mechanics" data-view="mechanics"><span class="nav-icon">⚙</span>Mekanik &amp; karyawan</a>
+        <a class="nav-link" href="#finance" data-view="finance"><span class="nav-icon">◈</span>Keuangan</a>
+        <p class="nav-label nav-spaced">LAINNYA</p>
+        <a class="nav-link" href="#reports" data-view="reports"><span class="nav-icon">▥</span>Laporan</a>
+        <a class="nav-link" href="#users" data-view="users"><span class="nav-icon">♧</span>Pengguna &amp; hak akses</a>
+        <a class="nav-link" href="#workshop-profile" data-view="workshop-profile"><span class="nav-icon">⌂</span>Profil bengkel</a>
+        <a class="nav-link" href="#settings" data-view="settings"><span class="nav-icon">⚙</span>Pengaturan</a>
+      </nav>
+      <div class="sidebar-bottom"><a class="help-card" href="mailto:nawangaditiya9ft@gmail.com?subject=Bantuan%20NADEV%20OTOMOTIF"><span class="help-icon">?</span><span class="help-copy"><b>Butuh bantuan?</b><small>Hubungi tim support kami</small></span><span class="arrow">↗</span></a><button class="profile" id="profileButton"><span class="avatar avatar-blue">NA</span><span class="profile-name"><b>Nawang Aditiya</b><small>Administrator</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button><div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><b id="crumbTitle">Dashboard</b></div><div class="top-actions"><button class="icon-button" id="topSearchButton" aria-label="Cari" title="Cari (Ctrl+K)">⌕</button><button class="icon-button notification" id="notificationButton" aria-label="Notifikasi" title="Notifikasi">♧<i id="notificationDot"></i></button><span class="top-divider"></span><span class="today-label" id="todayLabel"></span><button class="avatar avatar-blue top-avatar profile-menu-trigger" id="topProfileButton" aria-label="Menu profil">NA</button><div class="profile-menu" id="profileMenu"><div class="profile-menu-head"><span class="avatar avatar-blue">NA</span><span><b>Nawang Aditiya</b><small>Administrator</small></span></div><button type="button" data-view="workshop-profile">⌂ &nbsp; Profil bengkel</button><button type="button" id="logoutButton">↪ &nbsp; Keluar</button></div><div class="notification-menu" id="notificationMenu"><div class="notification-menu-head"><b>Notifikasi</b><button type="button" id="markNotificationsRead">Tandai dibaca</button></div><button class="notification-item" data-view="inventory"><span class="notification-bullet warning">!</span><span><b>Stok perlu diperiksa</b><small>8 produk berada di bawah stok minimum.</small></span></button><button class="notification-item" data-view="services"><span class="notification-bullet blue">⌁</span><span><b>Servis menunggu</b><small>Ada kendaraan yang menunggu pengerjaan.</small></span></button><button class="notification-item" data-view="transactions"><span class="notification-bullet green">Rp</span><span><b>Pembayaran tertunda</b><small>3 transaksi menunggu pembayaran.</small></span></button></div></div></header>
+      <div class="page-content" id="pageContent"></div>
+      <footer class="footer"><span>© 2025 NADEV OTOMOTIF</span><span>Workshop management system <i class="footer-dot"></i> v1.0</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/js/dashboard.js"></script>
+  <script src="assets/js/customers.js"></script>
+  <script src="assets/js/vehicles.js"></script>
+  <script src="assets/js/services.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/inventory.js"></script>
+  <script src="assets/js/purchases.js"></script>
+  <script src="assets/js/suppliers.js"></script>
+  <script src="assets/js/transactions.js"></script>
+  <script src="assets/js/mechanics.js"></script>
+  <script src="assets/js/finance.js"></script>
+  <script src="assets/js/reports.js"></script>
+  <script src="assets/js/settings.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

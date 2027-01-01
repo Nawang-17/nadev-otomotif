@@ -1,0 +1,3 @@
+/* Aturan tambahan untuk tabel lebar dan layout layar kecil. */
+@media(max-width:800px){.table-card{max-width:calc(100vw - 32px)}.table-scroll{overscroll-behavior-inline:contain}.list-table{min-width:650px}}
+@media(max-width:520px){.page-heading .heading-actions{flex-wrap:wrap}.heading-actions .button{min-width:0}.modal-backdrop{padding:12px}.modal-body{max-height:65vh;overflow:auto}}

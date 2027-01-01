@@ -1,0 +1,2 @@
+/* Komponen visual dashboard dan ringkasan. */
+.dashboard-welcome{display:flex;align-items:center;gap:7px}.metric-change{font-variant-numeric:tabular-nums}.chart-card .chart-area{min-width:0}.summary-legend b{font-variant-numeric:tabular-nums}
